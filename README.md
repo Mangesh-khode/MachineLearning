@@ -162,7 +162,7 @@ You can also open the notebooks directly using VS Code or Google Colab.
 
 **Mangesh Khode**
 
-AI & Data Science Trainer at DebugShala
+AI & Data Science Trainer
 
 - GitHub: [Mangesh-khode](https://github.com/Mangesh-khode)
 - LinkedIn: [Mangesh Khode](https://www.linkedin.com/in/mangesh-khode-457377251/)
